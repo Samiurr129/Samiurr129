@@ -1,25 +1,40 @@
 # Hi, I'm Samiur Rahman
 
-I'm a DBA researcher at the University of Gloucestershire, based in Bradford, UK. My doctoral research looks at how ready UK SME hauliers are to adopt hydrogen HGVs. I have guest lectured at the University of Gloucestershire, and I build data projects in Python and SQL.
+Doctoral Researcher at the University of Gloucestershire, based in Bradford, UK. My research focuses on Zero Emission readiness for UK SME freight, using Bayesian explainable AI.
 
-**Interests:** freight decarbonisation, business analytics, explainable AI and teaching.
+Lecturer in Business Administration and published researcher. I build with Python, R, SQL, machine learning and optimisation.
 
 ## Featured projects
 
-| Project | What it shows | Stack |
-| --- | --- | --- |
-| [supply-chain-agent-os](https://github.com/Samiurr129/supply-chain-agent-os) ([3D demo](https://samiurr129.github.io/supply-chain-agent-os/demo/)) | v0.2 multi-agent supply chain and SME freight OS with hybrid RAG, safe read-only text-to-SQL, OR optimisers, an MCP server and human approvals. 64/64 evaluation cases passed, with a live 3D demo | Python, FastAPI, MCP, RAG, SQL |
-| [HyFleet: hydrogen readiness analytics](https://github.com/Samiurr129/hyfleet-hydrogen-readiness-analytics) | Which UK HGVs should switch to hydrogen first, and at what hydrogen price the switch pays | Python, pandas, NumPy, SQL, Matplotlib, Seaborn |
-| [Hydrogen refuelling station optimisation](https://github.com/Samiurr129/hydrogen-refuelling-station-optimisation) | Zero Emission freight infrastructure planning for UK SME hauliers, using optimisation to place hydrogen refuelling stations | Python, optimisation, geospatial analytics |
-| [Credit card portfolio analytics](https://github.com/Samiurr129/credit-card-portfolio-analytics) | Portfolio KPIs, default prediction (test AUC 0.78) with SHAP, and K-Means risk tiers | Python, SQL, XGBoost, SHAP, Excel |
-| [Building energy forecasting](https://github.com/Samiurr129/building-energy-forecasting) | Four model families compared on hourly energy use (best: Gradient Boosting, R² 0.93) | Python, scikit-learn, XGBoost, PyTorch |
-| [Multimodal fake news detection](https://github.com/Samiurr129/multimodal-fake-news-detection) | Text plus image fusion beats either alone (accuracy 0.73 to 0.80) | Python, PyTorch, BERT, ResNet |
-| [NHS appointment no-show analytics](https://github.com/Samiurr129/nhs-appointment-no-show-analytics) | No-show patterns by waiting time, deprivation and clinic, with a Power BI dashboard | Python, SQL, Power BI, Excel |
+### 1. [Supply Chain Agent OS](https://github.com/Samiurr129/supply-chain-agent-os)
+
+[3D demo](https://samiurr129.github.io/supply-chain-agent-os/demo/) · v0.2 multi-agent supply chain OS, 64/64 evaluation cases passed.
+
+Python · FastAPI · MCP · RAG · SQL
+
+### 2. [HyFleet: hydrogen readiness analytics](https://github.com/Samiurr129/hyfleet-hydrogen-readiness-analytics)
+
+Zero Emission readiness: which UK HGVs should switch to hydrogen first, and at what hydrogen price the switch pays.
+
+Python · pandas · NumPy · SQL
+
+### 3. [Hydrogen refuelling station optimisation](https://github.com/Samiurr129/hydrogen-refuelling-station-optimisation)
+
+Zero Emission freight infrastructure planning for UK SME hauliers.
+
+Python · optimisation · geospatial analytics
+
+### More projects
+
+- [Credit card portfolio analytics](https://github.com/Samiurr129/credit-card-portfolio-analytics): default prediction (test AUC 0.78) with SHAP and K-Means risk tiers.
+- [Building energy forecasting](https://github.com/Samiurr129/building-energy-forecasting): four model families compared on hourly energy use (best R² 0.93).
+- [Multimodal fake news detection](https://github.com/Samiurr129/multimodal-fake-news-detection): text plus image fusion, accuracy 0.73 to 0.80.
+- [NHS appointment no-show analytics](https://github.com/Samiurr129/nhs-appointment-no-show-analytics): no-show patterns with a Power BI dashboard.
 
 ## Tools
 
-Python (pandas, NumPy, scikit-learn, XGBoost, PyTorch) · SQL · Power BI · Excel · Matplotlib and Seaborn · Git
+Python · R · SQL · machine learning · optimisation · Power BI · Excel · Git
 
-## Contact
+## Links
 
-[Portfolio](https://samiurr129.github.io/) · [ResearchGate](https://www.researchgate.net/profile/Samiur-Rahman-27) · [LinkedIn](https://www.linkedin.com/in/samiur-rahman-9b8a952b3/) · [samiurr129@gmail.com](mailto:samiurr129@gmail.com)
+[Portfolio](https://samiurr129.github.io/) · [LinkedIn](https://www.linkedin.com/in/samiur-rahman29/) · [ResearchGate](https://www.researchgate.net/profile/Samiur-Rahman-27) · [samiurr129@gmail.com](mailto:samiurr129@gmail.com)
