@@ -8,17 +8,6 @@ I'm a DBA researcher at the University of Gloucestershire, based in Bradford, UK
 
 | Project | What it shows | Stack |
 | --- | --- | --- |
+| [supply-chain-agent-os](https://github.com/Samiurr129/supply-chain-agent-os) ([3D demo](https://samiurr129.github.io/supply-chain-agent-os/demo/)) | v0.2 multi-agent supply chain and SME freight OS with hybrid RAG, safe read-only text-to-SQL, OR optimisers, an MCP server and human approvals. 64/64 evaluation cases passed, with a live 3D demo | Python, FastAPI, MCP, RAG, SQL |
 | [HyFleet: hydrogen readiness analytics](https://github.com/Samiurr129/hyfleet-hydrogen-readiness-analytics) | Which UK HGVs should switch to hydrogen first, and at what hydrogen price the switch pays | Python, pandas, NumPy, SQL, Matplotlib, Seaborn |
 | [Credit card portfolio analytics](https://github.com/Samiurr129/credit-card-portfolio-analytics) | Portfolio KPIs, default prediction (test AUC 0.78) with SHAP, and K-Means risk tiers | Python, SQL, XGBoost, SHAP, Excel |
-| [Hydrogen refuelling station optimisation](https://github.com/Samiurr129/hydrogen-refuelling-station-optimisation) | Demand-weighted placement of refuelling stations and how much demand they cover | Python, scikit-learn |
-| [NHS appointment delay analysis](https://github.com/Samiurr129/NHS-Appointment-Delay-Prediction) | Time-ordered forecasting with ARIMA and Prophet, tested against baselines | Python, statsmodels, Prophet |
-| [Multimodal fake news detection](https://github.com/Samiurr129/Multimodal-Fake-News-Detection) | Text and image classifier that joins BERT and CNN features | Python, PyTorch, Transformers |
-| [Building smarter AI search](https://github.com/Samiurr129/Building-Smarter-AI-Search) | LangChain research agent with Claude and fallback search | Python, LangChain |
-
-## Tools
-
-Python (pandas, NumPy, scikit-learn, XGBoost, PyTorch) · SQL · Power BI · Excel · Matplotlib and Seaborn · Git
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/samiur-rahman29/) · samiurr129@gmail.com
